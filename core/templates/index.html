@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
-
+{% load static %}
+{% load bootstrap4 %}
 {% block title %}Home{% endblock %}
-
 {% block content %}
 
 <!-- 1. Carrossel -->
@@ -23,9 +23,9 @@
 
 <!-- 3. Botões -->
 <section class="actions">
-    <a href="/cadastrar-equipe" class="btn">Cadastrar Equipe</a>
-    <a href="/login" class="btn">Logar</a>
-    <a href="/cadastrar-funcionario" class="btn">Cadastrar Funcionário</a>
+    <a href="{% url 'cadastrar-equipe' %}" class="btn">Cadastrar Equipe</a>
+    <a href="{% url 'login' %}" class="btn">Logar</a>
+    <a href="{% url 'cadastrar-funcionario' %}" class="btn">Cadastrar Funcionário</a>
 </section>
 
 {% endblock %}

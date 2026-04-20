@@ -1,9 +1,11 @@
+{% load static %}
+{% load bootstrap4 %}
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <title>{% block title %}Sistema Empresarial{% endblock %}</title>
-    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
 
@@ -12,10 +14,10 @@
         <h2>EmpresaX</h2>
         <ul>
             <li><a href="/">Home</a></li>
-            <li><a href="/cadastrar-equipe">Cadastrar Equipe</a></li>
-            <li><a href="/login">Login</a></li>
-            <li><a href="/cadastrar-funcionario">Funcionário</a></li>
-            <li><a href="/contato">Contato</a></li>
+            <li><a href="{% url 'cadastrar-equipe' %}">Cadastrar Equipe</a></li>
+            <li><a href="{% url 'login' %}">Login</a></li>
+            <li><a href="{% url 'cadastrar-funcionario' %}">Funcionário</a></li>
+            <li><a href="{% url 'contato' %}">Contato</a></li>
         </ul>
     </nav>
 </header>
