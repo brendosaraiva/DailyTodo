@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}Cadastrar Equipe{% endblock %}
+
+{% block content %}
+
+<h2>Cadastrar Equipe</h2>
+
+<form id="teamForm">
+    <input type="text" placeholder="Nome da equipe" required>
+    <input type="number" placeholder="Quantidade de membros" required>
+    <input type="text" placeholder="Profissões" required>
+
+    <button type="submit">Cadastrar</button>
+</form>
+
+<!-- Popup -->
+<div id="popup" class="popup">
+    <p>Código gerado: <strong id="codigo">XXXX</strong></p>
+    <button onclick="fecharPopup()">Fechar</button>
+</div>
+
+{% endblock %}

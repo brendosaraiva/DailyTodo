@@ -1,219 +1,31 @@
-{% load bootstrap4 %}
-{% load static %}
+{% extends 'base.html' %}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="{% static 'img/daily_todo.png' %}"></head>
-    {% bootstrap_css %}
-    <title>Title</title>
-    <link href="{% static 'css/style.css' %}" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<body>
-  <section class="gradient-custom-2">
-    <div class="container py-5 h-100">
-      <div class="row d-flex justify-content-center align-items-center h-100">
-        <div class="col-md-12 col-xl-10">
+{% block title %}Home{% endblock %}
 
-          <div class="card mask-custom">
-            <div class="card-body p-4 text-white">
+{% block content %}
 
-              <div class="text-center pt-3 pb-2">
-                <img src="{% static 'img/todo_logo.png' %}"
-                  alt="Check" width="60">
-                <h2 class="my-4">Daily Todo</h2>
-              </div>
+<!-- 1. Carrossel -->
+<section class="carousel">
+    <div class="slide active">Slide 1</div>
+    <div class="slide">Slide 2</div>
+    <div class="slide">Slide 3</div>
+</section>
 
-              <!-- Form -->
-              <form class="row row-cols-lg-auto g-3 justify-content-center align-items-center mb-4 pb-2">
-                <div class="col-12">
-                  <div class="task-header">
-                    <label for="taskInput">Tarefa:</label>
-
-                    <input type="text" id="taskInput" placeholder="Digite suas tarefas aqui...">
-
-                    <button id="saveBtn">Salvar</button>
-                    <button id="getTasksBtn">Receber Tarefa</button>
-                  </div>
-                </div>
-
-              </form>
-
-              <!-- Table -->
-              <table class="table text-white mb-0">
-                <thead>
-                  <tr>
-                    <th scope="col">Team Member</th>
-                    <th scope="col">Task</th>
-                    <th scope="col">Priority</th>
-                    <th scope="col">Actions</th>
-                  </tr>
-                </thead>
-
-                <tbody>
-
-                  <!-- ROW 1 -->
-                  <tr class="fw-normal">
-                    <th>
-                      <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava1-bg.webp"
-                        alt="avatar 1" style="width: 45px;">
-                      <span class="ms-2">Alice Mayer</span>
-                    </th>
-
-                    <td class="align-middle">Call Sam For payments</td>
-
-                    <td class="align-middle">
-                      <h6 class="mb-0"><span class="badge bg-danger">High priority</span></h6>
-                    </td>
-
-                    <td class="align-middle">
-                      <div class="d-flex align-items-center gap-2">
-
-                        <a href="#!" title="Done">
-                          <i class="fas fa-check fa-lg text-success"></i>
-                        </a>
-
-                        <a href="#!" title="Remove">
-                          <i class="fas fa-trash-alt fa-lg text-warning"></i>
-                        </a>
-
-                        <button class="btn btn-danger btn-sm ms-2">Delete</button>
-                        <button class="btn btn-success btn-sm">Finished</button>
-
-                      </div>
-                    </td>
-                  </tr>
-
-                  <!-- ROW 2 -->
-                  <tr class="fw-normal">
-                    <th>
-                      <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava2-bg.webp"
-                        alt="avatar 1" style="width: 45px;">
-                      <span class="ms-2">Kate Moss</span>
-                    </th>
-                    <td class="align-middle">Make payment to Bluedart</td>
-                    <td class="align-middle">
-                      <h6 class="mb-0"><span class="badge bg-success">Low priority</span></h6>
-                    </td>
-
-                    <td class="align-middle">
-                      <div class="d-flex align-items-center gap-2">
-
-                        <a href="#!" title="Done">
-                          <i class="fas fa-check fa-lg text-success"></i>
-                        </a>
-
-                        <a href="#!" title="Remove">
-                          <i class="fas fa-trash-alt fa-lg text-warning"></i>
-                        </a>
-
-                        <button class="btn btn-danger btn-sm ms-2">Delete</button>
-                        <button class="btn btn-success btn-sm">Finished</button>
-
-                      </div>
-                    </td>
-                  </tr>
-
-                  <!-- ROW 3 -->
-                  <tr class="fw-normal">
-                    <th>
-                      <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava3-bg.webp"
-                        alt="avatar 1" style="width: 45px;">
-                      <span class="ms-2">Danny McChain</span>
-                    </th>
-                    <td class="align-middle">Office rent</td>
-                    <td class="align-middle">
-                      <h6 class="mb-0"><span class="badge bg-warning">Middle priority</span></h6>
-                    </td>
-
-                    <td class="align-middle">
-                      <div class="d-flex align-items-center gap-2">
-
-                        <a href="#!" title="Done">
-                          <i class="fas fa-check fa-lg text-success"></i>
-                        </a>
-
-                        <a href="#!" title="Remove">
-                          <i class="fas fa-trash-alt fa-lg text-warning"></i>
-                        </a>
-
-                        <button class="btn btn-danger btn-sm ms-2">Delete</button>
-                        <button class="btn btn-success btn-sm">Finished</button>
-
-                      </div>
-                    </td>
-                  </tr>
-
-                  <!-- ROW 4 -->
-                  <tr class="fw-normal">
-                    <th>
-                      <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava5-bg.webp"
-                        alt="avatar 1" style="width: 45px;">
-                      <span class="ms-2">Alexa Chung</span>
-                    </th>
-                    <td class="align-middle">Office grocery shopping</td>
-                    <td class="align-middle">
-                      <h6 class="mb-0"><span class="badge bg-danger">High priority</span></h6>
-                    </td>
-
-                    <td class="align-middle">
-                      <div class="d-flex align-items-center gap-2">
-
-                        <a href="#!" title="Done">
-                          <i class="fas fa-check fa-lg text-success"></i>
-                        </a>
-
-                        <a href="#!" title="Remove">
-                          <i class="fas fa-trash-alt fa-lg text-warning"></i>
-                        </a>
-
-                        <button class="btn btn-danger btn-sm ms-2">Delete</button>
-                        <button class="btn btn-success btn-sm">Finished</button>
-
-                      </div>
-                    </td>
-                  </tr>
-
-                  <!-- ROW 5 -->
-                  <tr class="fw-normal">
-                    <th class="border-0">
-                      <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava6-bg.webp"
-                        alt="avatar 1" style="width: 45px;">
-                      <span class="ms-2">Ben Smith</span>
-                    </th>
-                    <td class="border-0 align-middle">Ask for Lunch to Clients</td>
-                    <td class="border-0 align-middle">
-                      <h6 class="mb-0"><span class="badge bg-success">Low priority</span></h6>
-                    </td>
-
-                    <td class="border-0 align-middle">
-                      <div class="d-flex align-items-center gap-2">
-
-                        <a href="#!" title="Done">
-                          <i class="fas fa-check fa-lg text-success"></i>
-                        </a>
-
-                        <a href="#!" title="Remove">
-                          <i class="fas fa-trash-alt fa-lg text-warning"></i>
-                        </a>
-
-                        <button class="btn btn-danger btn-sm ms-2">Delete</button>
-                        <button class="btn btn-success btn-sm">Finished</button>
-
-                      </div>
-                    </td>
-                  </tr>
-
-                </tbody>
-              </table>
-
-            </div>
-          </div>
-
-        </div>
-      </div>
+<!-- 2. Duas colunas -->
+<section class="two-columns">
+    <div class="left">
+        <img src="https://via.placeholder.com/400" alt="">
     </div>
-  </section>
-</body>
-</html>
+    <div class="right">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+    </div>
+</section>
+
+<!-- 3. Botões -->
+<section class="actions">
+    <a href="/cadastrar-equipe" class="btn">Cadastrar Equipe</a>
+    <a href="/login" class="btn">Logar</a>
+    <a href="/cadastrar-funcionario" class="btn">Cadastrar Funcionário</a>
+</section>
+
+{% endblock %}

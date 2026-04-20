@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Sistema Empresarial{% endblock %}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>EmpresaX</h2>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/cadastrar-equipe">Cadastrar Equipe</a></li>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/cadastrar-funcionario">Funcionário</a></li>
+            <li><a href="/contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <p>© 2026 Brendo Saraiva |
+        <a href="https://github.com/brendosaraiva/" target="_blank">GitHub</a>
+    </p>
+</footer>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
