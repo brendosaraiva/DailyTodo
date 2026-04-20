@@ -1,0 +1,241 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* CORPO COM FUNDO ROXO GLOBAL */
+html, body {
+  height: 100%;
+  background: linear-gradient(135deg, #9b46ff 0%, #518CFF 100%);
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* SECTION SEM ALTURA FORÇADA — AGORA CRESCE NATURALMENTE */
+.gradient-custom-2 {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;        /* garante preenchimento, mas permite crescer */
+}
+
+/* CARD */
+.mask-custom {
+  width: 100%;
+  max-width: 1200px;
+  background: rgba(0, 0, 0, 0.30);
+  border-radius: 32px;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  padding: 40px 45px 50px 45px;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* Remove comportamento do label flutuante */
+form .form-outline {
+  position: relative;
+}
+
+.task-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;           /* espaçamento entre label, input e botões */
+  margin-bottom: 18px;
+}
+
+.task-header label {
+  font-weight: 600;
+  color: #fff;
+}
+
+.task-header input {
+  flex: 1;             /* input cresce ocupando espaço */
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.task-header button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #ffffff33;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  transition: 0.2s;
+}
+
+.task-header button:hover {
+  background: #ffffff55;
+}
+
+form .form-label {
+  position: absolute;
+  top: -18px;
+  left: 2px;
+  font-size: 13px;
+  color: #ddd;
+  background: transparent;
+}
+
+/* Input no estilo do design */
+form .form-control {
+  background: #1f1f1f;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  width: 260px;              /* largura do input para caber na linha */
+}
+
+/* Mantém tudo perfeitamente alinhado na horizontal */
+form.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* Botões com estilo consistente */
+form .btn {
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+}
+
+form .btn-primary {
+  background: linear-gradient(135deg, #8c4bff, #5ca6ff);
+}
+
+form .btn-warning {
+  background: #f5a623;
+  color: #222;
+  font-weight: 700;
+}
+
+/* GRADIENTE EXATO DA IMAGEM */
+.gradient-custom-2 {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #9b46ff 0%, #518CFF 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* CARD PRINCIPAL COM CAMPO ARREDONDADO (IDÊNTICO À IMAGEM) */
+.mask-custom {
+  width: 100%;
+  max-width: 1200px;
+  background: rgba(0, 0, 0, 0.30);
+  border-radius: 32px;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  padding: 40px 45px 50px 45px;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* ÁREA DO TÍTULO NO CENTRO */
+.card-body {
+  padding: 0 !important;
+  text-align: center;
+}
+
+.card-body img {
+  width: 75px;
+  margin-top: 5px;
+}
+
+.card-body h2 {
+  margin-top: 18px;
+  margin-bottom: 35px;
+  font-size: 40px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* TABELA EXATA */
+.table {
+  background: transparent;
+  color: #fff;
+  border-collapse: collapse !important;
+}
+
+.table thead {
+  background: #222222;
+}
+
+.table thead th {
+  padding: 18px 15px;
+  font-size: 15px;
+  border-bottom: 1px solid #333 !important;
+  font-weight: 600;
+}
+
+.table tbody tr {
+  background: #2A2A2A;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table th,
+.table td {
+  padding: 16px 18px;
+  vertical-align: middle;
+  font-size: 15px;
+}
+
+/* AVATARES IDENTICOS */
+.table img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+/* BADGES IGUAIS */
+.badge {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  text-transform: none;
+}
+
+.bg-danger {
+  background-color: #de466d !important;
+}
+
+.bg-success {
+  background-color: #2cc96b !important;
+}
+
+.bg-warning {
+  background-color: #eab449 !important;
+}
+
+/* ÍCONES */
+.fas {
+  font-size: 20px;
+}
+
+.text-success {
+  color: #2cc96b !important;
+}
+
+.text-warning {
+  color: #eab449 !important;
+}
+
+.table td a {
+  cursor: pointer;
+}
